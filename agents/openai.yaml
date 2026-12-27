@@ -1,0 +1,4 @@
+interface:
+  display_name: "PCB Maker"
+  short_description: "Design and validate editable KiCad circuit boards"
+  default_prompt: "Use $pcb-maker to design and validate an editable KiCad PCB."

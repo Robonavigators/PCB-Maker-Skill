@@ -1,0 +1,3 @@
+Reference,Qty,Value,Manufacturer,Manufacturer part number,Footprint,Notes
+"J1;J2;J3",3,4-pin 2.54mm straight male header,Harwin,M20-9990445,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,Unkeyed; confirm hole and mating orientation
+"R1;R2",2,4.7k ohm 1% 0.6W,Vishay,MRS25000C4701FCT00,Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal,Fit only when pull-ups required; confirm lead bend and body envelope

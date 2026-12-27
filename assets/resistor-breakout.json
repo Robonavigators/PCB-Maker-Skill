@@ -1,0 +1,14 @@
+{
+  "name": "resistor-breakout",
+  "board": {"origin": [50, 50], "size": [35, 25]},
+  "components": [
+    {"ref":"J1","symbol":"Connector_Generic:Conn_01x02","value":"INPUT","footprint":"Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical","schematic":[50.8,50.8],"position":[55,60],"pins":{"1":"IN","2":"GND"}},
+    {"ref":"R1","symbol":"Device:R","value":"1k","footprint":"Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal","schematic":[76.2,50.8],"position":[63,60],"pins":{"1":"IN","2":"OUT"}},
+    {"ref":"J2","symbol":"Connector_Generic:Conn_01x02","value":"OUTPUT","footprint":"Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical","schematic":[101.6,50.8],"position":[80,60],"pins":{"1":"OUT","2":"GND"}}
+  ],
+  "routes":[
+    {"net":"IN","layer":"F.Cu","width":0.4,"points":["J1.1","R1.1"]},
+    {"net":"OUT","layer":"F.Cu","width":0.4,"points":["R1.2","J2.1"]},
+    {"net":"GND","layer":"B.Cu","width":0.4,"points":["J1.2","J2.2"]}
+  ]
+}

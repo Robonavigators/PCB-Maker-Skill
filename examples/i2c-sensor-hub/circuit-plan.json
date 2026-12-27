@@ -1,0 +1,213 @@
+{
+  "name": "RN-I2C-Hub-RevA",
+  "board": {
+    "origin": [
+      50,
+      50
+    ],
+    "size": [
+      45,
+      26
+    ]
+  },
+  "components": [
+    {
+      "ref": "J1",
+      "symbol": "Connector_Generic:Conn_01x04",
+      "value": "HOST",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical",
+      "schematic": [
+        50.8,
+        50.8
+      ],
+      "position": [
+        55,
+        58
+      ],
+      "pins": {
+        "1": "3V3",
+        "2": "GND",
+        "3": "SDA",
+        "4": "SCL"
+      },
+      "datasheet": "https://www.harwin.com/products/M20-9990445",
+      "description": "Harwin M20-9990445, 4-pin male 2.54 mm vertical THT header"
+    },
+    {
+      "ref": "J2",
+      "symbol": "Connector_Generic:Conn_01x04",
+      "value": "SENSOR A",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical",
+      "schematic": [
+        101.6,
+        50.8
+      ],
+      "position": [
+        70,
+        58
+      ],
+      "pins": {
+        "1": "3V3",
+        "2": "GND",
+        "3": "SDA",
+        "4": "SCL"
+      },
+      "datasheet": "https://www.harwin.com/products/M20-9990445",
+      "description": "Harwin M20-9990445, 4-pin male 2.54 mm vertical THT header"
+    },
+    {
+      "ref": "J3",
+      "symbol": "Connector_Generic:Conn_01x04",
+      "value": "SENSOR B",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical",
+      "schematic": [
+        152.4,
+        50.8
+      ],
+      "position": [
+        85,
+        58
+      ],
+      "pins": {
+        "1": "3V3",
+        "2": "GND",
+        "3": "SDA",
+        "4": "SCL"
+      },
+      "datasheet": "https://www.harwin.com/products/M20-9990445",
+      "description": "Harwin M20-9990445, 4-pin male 2.54 mm vertical THT header"
+    },
+    {
+      "ref": "R1",
+      "symbol": "Device:R",
+      "value": "4.7k",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "schematic": [
+        76.2,
+        88.9
+      ],
+      "position": [
+        56.5,
+        53.8
+      ],
+      "pins": {
+        "1": "3V3",
+        "2": "SDA"
+      },
+      "datasheet": "https://www.vishay.com/docs/28724/mrs16m25.pdf",
+      "description": "Vishay MRS25000C4701FCT00, 4.7k ohm +/-1% metal film, 0.6W axial"
+    },
+    {
+      "ref": "R2",
+      "symbol": "Device:R",
+      "value": "4.7k",
+      "footprint": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "schematic": [
+        127,
+        88.9
+      ],
+      "position": [
+        72,
+        53.8
+      ],
+      "pins": {
+        "1": "3V3",
+        "2": "SCL"
+      },
+      "datasheet": "https://www.vishay.com/docs/28724/mrs16m25.pdf",
+      "description": "Vishay MRS25000C4701FCT00, 4.7k ohm +/-1% metal film, 0.6W axial"
+    }
+  ],
+  "routes": [
+    {
+      "net": "3V3",
+      "layer": "F.Cu",
+      "width": 0.6,
+      "points": [
+        "J1.1",
+        "J2.1",
+        "J3.1"
+      ]
+    },
+    {
+      "net": "GND",
+      "layer": "F.Cu",
+      "width": 0.6,
+      "points": [
+        "J1.2",
+        "J2.2",
+        "J3.2"
+      ]
+    },
+    {
+      "net": "SDA",
+      "layer": "F.Cu",
+      "width": 0.3,
+      "points": [
+        "J1.3",
+        "J2.3",
+        "J3.3"
+      ]
+    },
+    {
+      "net": "SCL",
+      "layer": "F.Cu",
+      "width": 0.3,
+      "points": [
+        "J1.4",
+        "J2.4",
+        "J3.4"
+      ]
+    },
+    {
+      "net": "3V3",
+      "layer": "F.Cu",
+      "width": 0.4,
+      "points": [
+        "R1.1",
+        [
+          56.5,
+          58
+        ]
+      ]
+    },
+    {
+      "net": "3V3",
+      "layer": "F.Cu",
+      "width": 0.4,
+      "points": [
+        "R2.1",
+        [
+          72,
+          58
+        ]
+      ]
+    },
+    {
+      "net": "SDA",
+      "layer": "B.Cu",
+      "width": 0.3,
+      "points": [
+        "R1.2",
+        [
+          66.66,
+          59.74
+        ],
+        "J2.3"
+      ]
+    },
+    {
+      "net": "SCL",
+      "layer": "B.Cu",
+      "width": 0.3,
+      "points": [
+        "R2.2",
+        [
+          82.16,
+          62.78
+        ],
+        "J3.4"
+      ]
+    }
+  ]
+}
